@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wnętrza i Dekoracje — inspiracje do domu</title>
+<meta name="description" content="Inspiracje wnętrzarskie, poradniki i DIY dla osób, które kochają urządzanie domu.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Public+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --paper:#efe9dd;
+  --surface:#e6dfd0;
+  --ink:#2a2620;
+  --ink-soft:#615a4c;
+  --ink-faint:#8b8371;
+  --line:#c9c0aa;
+  --accent:#485c38;
+  --accent-soft:#7c8f68;
+  --ochre:#b5822f;
+}
+*{box-sizing:border-box;}
+html{background:var(--paper);}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Public Sans', system-ui, -apple-system, sans-serif;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:760px;margin:0 auto;padding:64px 24px 80px;}
+.eyebrow{
+  font-size:13px;letter-spacing:0.08em;text-transform:uppercase;
+  color:var(--accent-soft);margin-bottom:16px;
+}
+h1{
+  font-family:'Fraunces',Georgia,serif;font-weight:500;
+  font-size:clamp(2rem,5vw,2.8rem);line-height:1.12;
+  margin:0 0 18px;text-wrap:balance;letter-spacing:-0.01em;
+}
+h1 em{font-style:italic;color:var(--accent);}
+p.lede{font-size:1.08rem;color:var(--ink-soft);max-width:56ch;margin:0 0 34px;}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 44px;}
+@media (max-width:640px){.cards{grid-template-columns:1fr;}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px;}
+.card h3{margin:0 0 6px;font-size:1rem;font-family:'Fraunces',serif;font-weight:500;}
+.card p{margin:0;font-size:0.88rem;color:var(--ink-soft);}
+.cta{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--accent);color:var(--paper);
+  padding:13px 24px;border-radius:8px;text-decoration:none;
+  font-weight:600;font-size:0.95rem;
+}
+.cta:hover{background:var(--accent-soft);}
+footer{
+  border-top:1px solid var(--line);margin-top:60px;padding-top:20px;
+  font-size:13px;color:var(--ink-faint);display:flex;gap:18px;flex-wrap:wrap;
+}
+footer a{color:var(--ink-faint);}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">wnętrza &amp; dekoracje</div>
+  <h1>Inspiracje do domu,<br><em>które chce się zapisać.</em></h1>
+  <p class="lede">Poradniki, DIY i aranżacje wnętrz — od małych mieszkań po przytulne sypialnie. Wszystko, co pokazujemy na Pintereście, zaczyna się tutaj.</p>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Inspiracje</h3>
+      <p>Aranżacje salonów, sypialni i łazienek w stylach japandi, boho i warm minimal.</p>
+    </div>
+    <div class="card">
+      <h3>Poradniki</h3>
+      <p>Jak dobrać dywan, kanapę czy oświetlenie — konkretne odpowiedzi bez lania wody.</p>
+    </div>
+    <div class="card">
+      <h3>DIY</h3>
+      <p>Proste projekty do zrobienia w weekend, które zmieniają charakter wnętrza.</p>
+    </div>
+  </div>
+
+  <a class="cta" href="https://pl.pinterest.com/wnetrzaidekoracje/" target="_blank" rel="noopener">Zobacz nas na Pintereście →</a>
+
+  <footer>
+    <span>&copy; 2026 Wnętrza i Dekoracje</span>
+    <a href="polityka-prywatnosci.html">Polityka prywatności</a>
+    <a href="mailto:zyskujbezryzyka@gmail.com">Kontakt</a>
+  </footer>
+</div>
+</body>
+</html>
